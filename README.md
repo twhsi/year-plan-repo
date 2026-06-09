@@ -30,3 +30,7 @@ GitHub 02｜第二部｜九宮格年計劃與年度八領域設計。
 - `templates/eight-fields-template.md`：八領域模板
 - `docs/year-review.md`：年度回顧
 - `examples/example-year-plan.md`：年計劃範例
+
+## 授權
+
+本 Repo 以 CC BY 4.0 授權釋出。你可以分享、改作與延伸，請保留出處。
